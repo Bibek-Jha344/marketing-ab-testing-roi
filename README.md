@@ -159,3 +159,12 @@ From the project root:
 The generated analysis is available in
 [outputs/statistical_summary.txt](outputs/statistical_summary.txt).
 
+## Live Dashboard
+
+The Flask dashboard is defined in [src/app.py](src/app.py).
+
+```powershell
+& ".\.venv\Scripts\python.exe" -m pip install -r requirements.txt
+& ".\.venv\Scripts\python.exe" src/app.py
+```
+
