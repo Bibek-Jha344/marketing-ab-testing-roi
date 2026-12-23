@@ -1,0 +1,54 @@
+MARKETING CAMPAIGN A/B TEST & CHANNEL ROI ANALYSIS
+======================================================
+Rows analyzed: 40,000
+Unique users: 40,000
+
+FUNNEL METRICS
+------------------------------------------------------
+Overall CTR: 9.57%
+Overall CVR (conversion/user): 1.21%
+Overall CVR (conversion/click): 12.69%
+Overall CAC: $228.22
+Overall ROAS: 0.26x
+
+CHANNEL FUNNEL AND ROI
+------------------------------------------------------
+Instagram Ads: CTR=9.61%, CVR(user)=1.13%, CAC=$197.44, ROAS=0.28x
+Google Search: CTR=10.65%, CVR(user)=1.40%, CAC=$236.60, ROAS=0.29x
+YouTube: CTR=5.46%, CVR(user)=0.44%, CAC=$1046.57, ROAS=0.04x
+Email: CTR=12.65%, CVR(user)=1.97%, CAC=$43.13, ROAS=1.46x
+
+CAMPAIGN GROUP FUNNEL
+------------------------------------------------------
+Control: CTR=8.83%, CVR=1.09%, CAC=$253.33, ROAS=0.22x
+Variant: CTR=10.31%, CVR=1.34%, CAC=$207.96, ROAS=0.31x
+
+FORMAL STATISTICAL HYPOTHESIS TESTS
+------------------------------------------------------
+1) Conversion-rate lift: Two-proportion Z-test equivalence
+Control conversions: 217/19,890 (CVR=1.09%)
+Variant conversions: 269/20,110 (CVR=1.34%)
+Absolute lift: 0.0025 (0.25%)
+Relative lift: 22.61%
+95% CI for absolute lift: [0.0003, 0.0046]
+Chi-square statistic: 5.0682
+Chi-square degrees of freedom: 1
+Chi-square exact p-value: 0.0243684
+Conclusion (alpha=0.05): STATISTICALLY SIGNIFICANT
+
+2) Revenue per user: Welch's independent-samples t-test
+Control mean revenue/user: $0.6066
+Variant mean revenue/user: $0.8575
+Mean difference (Variant - Control): $0.2510
+95% CI for mean difference: [$0.1124, $0.3895]
+Welch t-statistic: -3.5507
+Welch exact p-value: 0.00038465
+Conclusion (alpha=0.05): STATISTICALLY SIGNIFICANT
+
+CHANNEL RANKING AND RECOMMENDATION
+------------------------------------------------------
+1. Email - ROAS=1.46x, CAC=$43.13
+2. Google Search - ROAS=0.29x, CAC=$236.60
+3. Instagram Ads - ROAS=0.28x, CAC=$197.44
+4. YouTube - ROAS=0.04x, CAC=$1046.57
+Budget recommendation: reallocate spend away from YouTube (lowest ROAS=0.04x) toward Email and Google Search.
