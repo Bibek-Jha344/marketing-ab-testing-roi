@@ -159,14 +159,3 @@ From the project root:
 The generated analysis is available in
 [outputs/statistical_summary.txt](outputs/statistical_summary.txt).
 
-## Live Dashboard
-
-Install Flask and start the local dashboard:
-
-```powershell
-& ".\.venv\Scripts\python.exe" -m pip install Flask
-& ".\.venv\Scripts\python.exe" src/app.py
-```
-
-Open `http://localhost:5000/`. The JSON summary endpoint is available at
-`http://localhost:5000/api/summary`.
